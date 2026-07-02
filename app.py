@@ -244,7 +244,6 @@ def home():
             "/like": "GET - Send likes to a player (uid & jumlah parameters required)",
             "?uid=123456789&jumlah=5": "Example - Use 5 random accounts",
             "/tokens": "GET - Get available tokens",
-            "/accounts": "GET - Get total accounts count",
             "/": "GET - API status"
         }
     })
